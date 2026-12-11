@@ -1,0 +1,28 @@
+# Latency Sample Summary
+
+> Summarize network round-trip times, loss and variation from recorded probe samples.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: JSON array of RTT milliseconds or null for loss
+- Outputs: Packet loss, latency percentiles and adjacent-sample variation
+- Example: `python tool.py samples.json`
+- Limitations: Does not send probes; variation is not RFC interarrival jitter.
+- Topics: benchmark, latency, network-monitoring, packet-loss, python, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
